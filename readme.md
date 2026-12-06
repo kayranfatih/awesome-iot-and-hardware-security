@@ -76,6 +76,7 @@ Thanks to all [contributors](https://github.com/kayranfatih/awesome-iot-and-hard
 - [HydraNFC](https://hydrabus.com/hydranfc-1-0-specifications) - NFC shield for HydraBus to sniff, read, write, and emulate 13.56 MHz NFC tags.
 - [ChameleonUltra](https://github.com/RfidResearchGroup/ChameleonUltra) - Open-source NFC emulation and research platform for low-frequency and high-frequency RFID work.
 - [libnfc](https://github.com/nfc-tools/libnfc) - Platform-independent NFC library and tools for working with readers and tags.
+- [BomberCat](https://github.com/ElectronicCats/BomberCat) - Open-hardware NFC and magnetic-stripe tool (RP2040, NXP PN7150, ESP32) that reads, emulates, and relays cards, including NFCGate relays over Wi-Fi.
 - [MIFARE Classic Tool](https://github.com/ikarus23/MifareClassicTool) - Android app for reading, writing, analyzing, and cloning MIFARE Classic tags.
 
 ### Bluetooth and BLE
