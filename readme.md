@@ -100,6 +100,7 @@ Thanks to all [contributors](https://github.com/kayranfatih/awesome-iot-and-hard
 - [nRF52840 Dongle](https://www.nordicsemi.com/Products/Development-hardware/nRF52840-Dongle) - Low-cost USB dongle supporting Bluetooth LE, Thread, Zigbee, and IEEE 802.15.4, often used as a sniffer.
 - [ZigDiggity](https://github.com/BishopFox/zigdiggity) - Zigbee hacking toolkit from Bishop Fox.
 - [KillerBee](https://github.com/riverloopsec/killerbee) - Framework and tools for sniffing, injecting, and auditing Zigbee and IEEE 802.15.4 networks.
+- [CatSniffer](https://github.com/ElectronicCats/CatSniffer) - Open-hardware USB stick with a TI CC1352P7 and a Semtech SX1262 for sniffing and attacking Zigbee, Thread, BLE, LoRa, and Sub-1 GHz traffic, with Wireshark extcap support.
 
 ### LoRaWAN, Thread and Cellular
 - [LoRaWAN Auditing Framework](https://github.com/IOActive/laf) - Tools to craft, parse, send, analyze, and crack LoRaWAN packets during security audits.
