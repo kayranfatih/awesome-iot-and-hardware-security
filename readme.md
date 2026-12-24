@@ -281,8 +281,8 @@ Thanks to all [contributors](https://github.com/kayranfatih/awesome-iot-and-hard
 - [ZeroLog Firmware Index](https://firmware-index.zerolog.ch/) - Searchable catalog of hardware firmware release histories, vendor security advisories, and CISA KEV status across networking, NAS, BMC, and storage devices.
 
 - [CamFirmware](https://camfirmware.com) - Free index of camera firmware, hacks and custom firmware for 443 models across 16 brands; a reference corpus of official/community firmware versions per model.
--
-- ## YouTube Channels
+
+## YouTube Channels
 - [Colin O'Flynn](https://www.youtube.com/@ColinOFlynn) - Fault injection, side-channel analysis, and ChipWhisperer demos.
 - [Joe Grand aka kingpin](https://www.youtube.com/@JoeGrand) - Hardware hacking projects, including crypto wallet recoveries.
 - [stacksmashing](https://www.youtube.com/@stacksmashing) - Hardware hacking and reverse engineering of consumer devices.
