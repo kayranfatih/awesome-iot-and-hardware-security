@@ -95,6 +95,7 @@ Thanks to all [contributors](https://github.com/kayranfatih/awesome-iot-and-hard
 - [aircrack-ng](https://www.aircrack-ng.org/) - Suite for monitoring, attacking, testing, and cracking Wi-Fi networks.
 - [Kismet](https://www.kismetwireless.net/) - Wireless network and device detector, sniffer, and WIDS that also supports Bluetooth, Zigbee, and SDR sources.
 - [ESP32 Marauder](https://github.com/justcallmekoko/ESP32Marauder) - Offensive and defensive Wi-Fi and Bluetooth toolkit running on ESP32 boards.
+- [Minino](https://github.com/ElectronicCats/Minino) - Open-hardware ESP32-C6 board with GPS, microSD, and OLED display for sniffing and auditing Wi-Fi, BLE, Zigbee, and Thread devices, with PCAP capture for Wireshark.
 
 ### Zigbee
 - [RaspBee](https://phoscon.de/en/raspbee/) - Zigbee gateway board for the Raspberry Pi.
