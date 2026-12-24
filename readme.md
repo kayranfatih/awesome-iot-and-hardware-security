@@ -108,6 +108,7 @@ Thanks to all [contributors](https://github.com/kayranfatih/awesome-iot-and-hard
 - [LoRaWAN Auditing Framework](https://github.com/IOActive/laf) - Tools to craft, parse, send, analyze, and crack LoRaWAN packets during security audits.
 - [ChirpOTLE](https://github.com/seemoo-lab/chirpotle) - LoRaWAN security evaluation framework for practical attacks on real networks.
 - [OpenThread](https://openthread.io/) - Open-source implementation of the Thread networking protocol, useful for building Thread and Matter test networks.
+- [PQMesh](https://github.com/nazeeh111/PQMesh) - Experimental ML-KEM-768 and ML-DSA-44 DTLS 1.3 test harness for replaying credential rotation and packet drops on synthetic sleepy IPv6/Thread links.
 - [QCSuper](https://github.com/P1sec/QCSuper) - Captures 2G/3G/4G radio frames from Qualcomm-based phones and modems into Wireshark.
 - [LTESniffer](https://github.com/SysSec-KAIST/LTESniffer) - Open-source LTE downlink and uplink eavesdropper.
 - [srsRAN Project](https://www.srsran.com/) - Open-source 4G and 5G software radio suite for building cellular test networks.
