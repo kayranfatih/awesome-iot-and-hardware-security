@@ -250,6 +250,7 @@ Thanks to all [contributors](https://github.com/kayranfatih/awesome-iot-and-hard
 - [ISO/SAE 21434](https://www.iso.org/standard/70918.html) - Cybersecurity engineering standard for road vehicle electrical and electronic systems.
 - [UN Regulation No. 155](https://unece.org/transport/documents/2021/03/standards/un-regulation-no-155-cyber-security-and-cyber-security) - UNECE regulation requiring a cyber security management system for vehicle type approval.
 - [UN Regulation No. 156](https://unece.org/transport/documents/2021/03/standards/un-regulation-no-156-software-update-and-software-update) - UNECE regulation on software update management systems for vehicles.
+- [EU Cyber Resilience Act IoT compliance guide](https://cyberresilienceactdirectory.com/guides/cyber-resilience-act-iot-compliance) - Free guide to how the EU Cyber Resilience Act applies to connected hardware, firmware and IoT products.
 
 ## Books
 - [Microcontroller Exploits](https://nostarch.com/microcontroller-exploits) - 2024, Publisher: No Starch Press, Author(s): Travis Goodspeed.
